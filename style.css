@@ -1,0 +1,54 @@
+@import url("https://use.typekit.net/qra1ayp.css");
+
+body {
+    background-image: url(rick.gif);
+}
+
+
+/* Keyframes to move the background position */
+@keyframes rainbow-animation {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.titulo {
+    padding: 4em;
+    -webkit-text-stroke: 3px black;
+    animation: spin 2ms linear infinite;
+
+     /* Create the rainbow gradient */
+  background: linear-gradient(
+    to right, 
+    red, orange, yellow, green, blue, indigo, violet, red
+  );
+  
+  /* Size background larger than text to allow movement */
+  background-size: 400% 100%;
+  
+  /* Clip background to the text and make text transparent */
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* Apply the animation */
+  animation: rainbow-animation 500ms linear infinite;
+}
+
+.texto {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    height: 100%;  
+} 
+
+h1 {
+    font-family: "comic-sans-ms", sans-serif;
+    font-size: 5em;
+    color: yellow;
+    -webkit-text-stroke: 8px black;
+    paint-order: stroke fill;
+
+}
